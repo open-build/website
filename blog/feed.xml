@@ -4,7 +4,7 @@
         <title>Open Build Training Blog</title>
         <description>Daily technical articles on cloud native development with AI assistance</description>
         <link>https://open.build/training-blog.html</link>
-        <lastBuildDate>Fri, 03 Oct 2025 07:30:05 </lastBuildDate>
+        <lastBuildDate>Thu, 26 Nov 2026 07:53:02 </lastBuildDate>
         <generator>Open Build Blog System</generator>
         <item>
             <title>Supply Chain Management System</title>
@@ -13,14 +13,6 @@
             <category>Logistics</category>
             <pubDate>Fri, 03 Oct 2025 08:00:00 GMT</pubDate>
             <guid>https://open.build/blog/articles/day-5-2025-10-03.html</guid>
-        </item>
-        <item>
-            <title>Smart Building Management System</title>
-            <description>Real-time monitoring and control of building systems and energy usage</description>
-            <link>https://open.build/blog/articles/day-4-2025-10-02.html</link>
-            <category>IoT</category>
-            <pubDate>Thu, 02 Oct 2025 08:00:00 GMT</pubDate>
-            <guid>https://open.build/blog/articles/day-4-2025-10-02.html</guid>
         </item>
         <item>
             <title>Learning Management Platform</title>
