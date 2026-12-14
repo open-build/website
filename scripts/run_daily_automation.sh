@@ -8,7 +8,9 @@ export PATH="/usr/local/bin:/usr/bin:/bin"
 export HOME="/Users/greglind"
 
 # Change to project directory
-cd "/Users/greglind/Projects/Sales and Marketing/websites/open-build-new-website"
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+PROJECT_DIR="$(dirname "$SCRIPT_DIR")"
+cd "$PROJECT_DIR"
 
 # Load environment variables
 if [ -f .env ]; then
@@ -16,19 +18,19 @@ if [ -f .env ]; then
 fi
 
 # Log start time
-echo "$(date): Starting Open Build daily outreach automation..." >> "/Users/greglind/Projects/Sales and Marketing/websites/open-build-new-website/logs/cron.log"
+echo "$(date): Starting Open Build daily outreach automation..." >> "$PROJECT_DIR/logs/cron.log"
 
 # Run the automation with proper error handling
-"/Users/greglind/Projects/Sales and Marketing/websites/open-build-new-website/.venv/bin/python" "/Users/greglind/Projects/Sales and Marketing/websites/open-build-new-website/scripts/outreach_automation.py" --run >> "/Users/greglind/Projects/Sales and Marketing/websites/open-build-new-website/logs/daily_automation.log" 2>> "/Users/greglind/Projects/Sales and Marketing/websites/open-build-new-website/logs/daily_automation_errors.log"
+"$PROJECT_DIR/.venv/bin/python" "$PROJECT_DIR/scripts/outreach_automation.py" --run >> "$PROJECT_DIR/logs/daily_automation.log" 2>> "$PROJECT_DIR/logs/daily_automation_errors.log"
 
 # Check exit status
 if [ $? -eq 0 ]; then
-    echo "$(date): Daily automation completed successfully" >> "/Users/greglind/Projects/Sales and Marketing/websites/open-build-new-website/logs/cron.log"
+    echo "$(date): Daily automation completed successfully" >> "$PROJECT_DIR/logs/cron.log"
 else
-    echo "$(date): Daily automation failed with exit code $?" >> "/Users/greglind/Projects/Sales and Marketing/websites/open-build-new-website/logs/cron.log"
+    echo "$(date): Daily automation failed with exit code $?" >> "$PROJECT_DIR/logs/cron.log"
     
     # Send error notification email
-    "/Users/greglind/Projects/Sales and Marketing/websites/open-build-new-website/.venv/bin/python" -c "
+    "$PROJECT_DIR/.venv/bin/python" -c "
 import smtplib
 import os
 from email.mime.text import MIMEText
@@ -82,8 +84,8 @@ Open Build Outreach Automation System
     print('Error notification sent successfully')
 except Exception as e:
     print(f'Failed to send error notification: {e}')
-" >> "/Users/greglind/Projects/Sales and Marketing/websites/open-build-new-website/logs/cron.log" 2>&1
+" >> "$PROJECT_DIR/logs/cron.log" 2>&1
 fi
 
 # Log completion
-echo "$(date): Cron job execution completed" >> "/Users/greglind/Projects/Sales and Marketing/websites/open-build-new-website/logs/cron.log"
+echo "$(date): Cron job execution completed" >> "$PROJECT_DIR/logs/cron.log"
