@@ -50,6 +50,22 @@
   <script data-forgeweb-analytics>window.FW_ANALYTICS={"site": "open-build", "collector": "https://forgeweb-analytics.forgeweb-analytics-worker.workers.dev/collect"};
 /*! ForgeWeb Analytics | no cookies, no storage, no personal data */
 (function(w,d,n){var s=d.currentScript,c=w.FW_ANALYTICS||{};function a(k){return s&&s.getAttribute("data-"+k)}var t=c.site||a("site"),U=c.collector||a("collector"),L=c.local||(s&&s.hasAttribute("data-local"));if(!t||!U||n.webdriver)return;if(!L&&/^(localhost|127\.|\[::1\]|0\.0\.0\.0)/.test(location.hostname))return;function S(p){var l=location,q=new URLSearchParams(l.search),u={},r="";["source","medium","campaign","term","content"].forEach(function(k){var v=q.get("utm_"+k);if(v)u[k]=v.slice(0,100)});try{var h=new URL(d.referrer).hostname;if(h!==l.hostname)r=h}catch(e){}var b=JSON.stringify({s:t,p:p||l.pathname,r:r,u:u,w:screen.width});if(!(n.sendBeacon&&n.sendBeacon(U,new Blob([b],{type:"text/plain"}))))fetch(U,{method:"POST",body:b,keepalive:true,credentials:"omit"}).catch(function(){})}if(d.visibilityState==="prerender"){d.addEventListener("visibilitychange",function f(){if(d.visibilityState!=="prerender"){d.removeEventListener("visibilitychange",f);S()}})}else S();w.fwa=S})(window,document,navigator);</script>
+
+    <!-- SEO: canonical, social cards, feed -->
+    <link rel="canonical" href="https://www.open.build/training-blog.html">
+    <link rel="alternate" type="application/rss+xml" title="Open Build Training Blog" href="blog/feed.xml">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Open Build">
+    <meta property="og:title" content="Training Blog - Open Build Foundry">
+    <meta property="og:description" content="Daily technical training articles on cloud native development with AI assistance. Learn to build scalable services using Buildly.io tools and the Radical Therapy process.">
+    <meta property="og:url" content="https://www.open.build/training-blog.html">
+    <meta property="og:image" content="https://www.open.build/assets/img/comms.png">
+    <meta property="og:image:width" content="1496">
+    <meta property="og:image:height" content="759">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Training Blog - Open Build Foundry">
+    <meta name="twitter:description" content="Daily technical training articles on cloud native development with AI assistance. Learn to build scalable services using Buildly.io tools and the Radical Therapy process.">
+    <meta name="twitter:image" content="https://www.open.build/assets/img/comms.png">
 </head>
 <body class="font-['Inter'] bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300">
     <!-- Navigation -->
@@ -401,6 +417,8 @@
                     <div class="text-gray-400">
                         <p>Daily articles delivered at 8:00 AM</p>
                         <p class="mt-2">Powered by Ollama AI</p>
+                        <p class="mt-4"><a href="https://www.youtube.com/@openbuild7609" target="_blank" rel="noopener" class="text-white hover:text-red-400 transition-colors"><i class="fab fa-youtube mr-2"></i>Watch on YouTube</a></p>
+                        <p class="mt-2"><a href="blog/feed.xml" class="hover:text-white transition-colors"><i class="fas fa-rss mr-2"></i>RSS feed</a></p>
                     </div>
                 </div>
             </div>

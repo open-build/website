@@ -46,6 +46,49 @@
   <script data-forgeweb-analytics>window.FW_ANALYTICS={"site": "open-build", "collector": "https://forgeweb-analytics.forgeweb-analytics-worker.workers.dev/collect"};
 /*! ForgeWeb Analytics | no cookies, no storage, no personal data */
 (function(w,d,n){var s=d.currentScript,c=w.FW_ANALYTICS||{};function a(k){return s&&s.getAttribute("data-"+k)}var t=c.site||a("site"),U=c.collector||a("collector"),L=c.local||(s&&s.hasAttribute("data-local"));if(!t||!U||n.webdriver)return;if(!L&&/^(localhost|127\.|\[::1\]|0\.0\.0\.0)/.test(location.hostname))return;function S(p){var l=location,q=new URLSearchParams(l.search),u={},r="";["source","medium","campaign","term","content"].forEach(function(k){var v=q.get("utm_"+k);if(v)u[k]=v.slice(0,100)});try{var h=new URL(d.referrer).hostname;if(h!==l.hostname)r=h}catch(e){}var b=JSON.stringify({s:t,p:p||l.pathname,r:r,u:u,w:screen.width});if(!(n.sendBeacon&&n.sendBeacon(U,new Blob([b],{type:"text/plain"}))))fetch(U,{method:"POST",body:b,keepalive:true,credentials:"omit"}).catch(function(){})}if(d.visibilityState==="prerender"){d.addEventListener("visibilitychange",function f(){if(d.visibilityState!=="prerender"){d.removeEventListener("visibilitychange",f);S()}})}else S();w.fwa=S})(window,document,navigator);</script>
+
+    <!-- SEO: canonical, social cards, feed -->
+    <link rel="canonical" href="https://www.open.build/">
+    <link rel="alternate" type="application/rss+xml" title="Open Build Training Blog" href="blog/feed.xml">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Open Build">
+    <meta property="og:title" content="Open Build - Open Infrastructure for AI-Native Software Development">
+    <meta property="og:description" content="Open Build is an open-source foundation building the infrastructure, standards, and training systems for AI-native software development.">
+    <meta property="og:url" content="https://www.open.build/">
+    <meta property="og:image" content="https://www.open.build/assets/img/comms.png">
+    <meta property="og:image:width" content="1496">
+    <meta property="og:image:height" content="759">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Open Build - Open Infrastructure for AI-Native Software Development">
+    <meta name="twitter:description" content="Open Build is an open-source foundation building the infrastructure, standards, and training systems for AI-native software development.">
+    <meta name="twitter:image" content="https://www.open.build/assets/img/comms.png">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://www.open.build/#organization",
+  "name": "Open Build",
+  "url": "https://www.open.build/",
+  "logo": "https://www.open.build/assets/img/OPEN-BUILD-LOGO.png",
+  "description": "Open-source foundation building the infrastructure, standards, and training systems for AI-native software development.",
+  "sameAs": [
+    "https://www.youtube.com/@openbuild7609",
+    "https://github.com/buildlyio"
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://www.open.build/#website",
+  "name": "Open Build",
+  "url": "https://www.open.build/",
+  "publisher": {
+    "@id": "https://www.open.build/#organization"
+  }
+}
+    </script>
 </head>
 <body class="font-['Inter'] bg-white dark:bg-gray-900 dark:bg-gray-900 text-gray-900 dark:text-white dark:text-white transition-colors duration-300">
 
@@ -736,6 +779,7 @@
                         <li><a href="#training" class="hover:text-blue-400 transition-colors">Training Pathways</a></li>
                         <li><a href="training-blog.html" class="hover:text-blue-400 transition-colors">Training Blog</a></li>
                         <li><a href="https://github.com/buildlyio" target="_blank" class="hover:text-blue-400 transition-colors">GitHub</a></li>
+                        <li><a href="https://www.youtube.com/@openbuild7609" target="_blank" rel="noopener" class="hover:text-blue-400 transition-colors"><i class="fab fa-youtube mr-1"></i>Watch on YouTube</a></li>
                     </ul>
                 </div>
                 
@@ -749,6 +793,9 @@
                     <div class="flex space-x-4 mt-4">
                         <a href="https://github.com/buildlyio" target="_blank" class="w-8 h-8 bg-gray-700 rounded-lg flex items-center justify-center hover:bg-blue-600 transition-colors">
                             <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.youtube.com/@openbuild7609" target="_blank" rel="noopener" aria-label="Open Build on YouTube" class="w-8 h-8 bg-gray-700 rounded-lg flex items-center justify-center hover:bg-red-600 transition-colors">
+                            <i class="fab fa-youtube"></i>
                         </a>
                         <a href="#" class="w-8 h-8 bg-gray-700 rounded-lg flex items-center justify-center hover:bg-blue-600 transition-colors">
                             <i class="fab fa-twitter"></i>
