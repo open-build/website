@@ -73,7 +73,7 @@ Every article MUST integrate content from these authoritative sources:
 
 ### Manual Generation
 ```bash
-cd /Users/greglind/Projects/open-build/open-build-new-website
+cd /Users/greglind/Projects/Buildly/open-build/open-build-new-website
 python3 scripts/blog_generator.py --generate
 python3 scripts/update_blog_index.py
 ```
